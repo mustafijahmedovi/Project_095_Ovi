@@ -102,8 +102,8 @@ class HomePage extends StatelessWidget {
                   child: Text(
                     "Container 1 with padding",
                     style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 18,
+                      color: Color.fromARGB(255, 30, 234, 15),
+                      fontSize: 20,
                     ),
                   ),
                 ),
@@ -132,7 +132,7 @@ class HomePage extends StatelessWidget {
                     "Container 2 without padding",
                     style: TextStyle(
                       color: Colors.white,
-                      fontSize: 18,
+                      fontSize: 25,
                     ),
                   ),
                 ),

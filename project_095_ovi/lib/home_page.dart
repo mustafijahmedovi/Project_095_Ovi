@@ -56,58 +56,91 @@ class HomePage extends StatelessWidget {
         ],
       ),
 
-      body: Column(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: [
-          const SizedBox(height: 20),
+      body: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            const SizedBox(height: 20),
 
-          const Padding(
-            padding: EdgeInsets.all(10),
-            child: Text(
-              "Hello 63C ",
-              style: TextStyle(
-                fontSize: 22,
-                fontWeight: FontWeight.bold,
+            const Padding(
+              padding: EdgeInsets.all(10),
+              child: Text(
+                "Hello 63C ",
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
             ),
-          ),
 
-          const Text(
-            "Welcome to the homepage",
-            style: TextStyle(fontSize: 16, color: Colors.black54),
-          ),
+            const Text(
+              "Welcome to the homepage",
+              style: TextStyle(fontSize: 16, color: Colors.black54),
+            ),
 
-          const SizedBox(height: 20),
+            const SizedBox(height: 20),
 
-          Center(
-            child: Container(
-              height: 250,
-              width: 300,
-              padding: const EdgeInsets.all(20),
-              margin: const EdgeInsets.all(20),
-              decoration: BoxDecoration(
-                color: Colors.blueGrey,
-                borderRadius: BorderRadius.circular(15),
-                boxShadow: [
-                  BoxShadow(
-                    color: Colors.black26,
-                    blurRadius: 8,
-                    offset: Offset(2, 4),
-                  )
-                ],
-              ),
-              child: const Center(
-                child: Text(
-                  "Container",
-                  style: TextStyle(
-                    color: Colors.white,
-                    fontSize: 18,
+            // First Container
+            Center(
+              child: Container(
+                height: 250,
+                width: 300,
+                padding: const EdgeInsets.all(20),
+                margin: const EdgeInsets.all(20),
+                decoration: BoxDecoration(
+                  color: Colors.blueGrey,
+                  borderRadius: BorderRadius.circular(15),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black26,
+                      blurRadius: 8,
+                      offset: Offset(2, 4),
+                    )
+                  ],
+                ),
+                child: const Center(
+                  child: Text(
+                    "Container 1 with padding",
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 18,
+                    ),
                   ),
                 ),
               ),
             ),
-          ),
-        ],
+
+            // Second Container
+            Center(
+              child: Container(
+                height: 350,
+                width: 500,
+                margin: const EdgeInsets.all(20),
+                decoration: BoxDecoration(
+                  color: Colors.red,
+                  borderRadius: BorderRadius.circular(15),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black26,
+                      blurRadius: 8,
+                      offset: Offset(2, 4),
+                    )
+                  ],
+                ),
+                child: const Center(
+                  child: Text(
+                    "Container 2 without padding",
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 18,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+
+          ],
+        ),
       ),
 
       floatingActionButton: FloatingActionButton(

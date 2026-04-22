@@ -23,7 +23,23 @@ class HomePage extends StatelessWidget {
             fontSize: 20,
           ),
         ),
-        leading: const Icon(Icons.home, color: Colors.green),
+        leadingWidth: 140,
+        leading: Row(
+          children: [
+            IconButton(
+              onPressed: () => showMessage(context, "Home clicked"),
+              icon: const Icon(Icons.home, color: Colors.green),
+            ),
+            IconButton(
+              onPressed: () => showMessage(context, "Search clicked"),
+              icon: const Icon(Icons.search, color: Colors.white),
+            ),
+            IconButton(
+              onPressed: () => showMessage(context, "Notifications clicked"),
+              icon: const Icon(Icons.notifications, color: Colors.white),
+            ),
+          ],
+        ),
         actions: [
           IconButton(
             onPressed: () => showMessage(context, "Settings clicked"),
@@ -120,7 +136,6 @@ class HomePage extends StatelessWidget {
             onTap: () => showMessage(context, "Profile clicked"),
           ),
         ],
-        
       ),
     );
   }
